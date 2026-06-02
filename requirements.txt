@@ -1,0 +1,4 @@
+# El framework corre sin dependencias externas usando el modelo mock.
+# Opcionales:
+pytest>=8.0        # para correr los tests
+# openai>=1.0      # descomentar para usar --model openai
